@@ -1,0 +1,311 @@
+char_1015_aglna2.png
+	size: 400, 400
+	format: RGBA8888
+	filter: Linear, Linear
+	repeat: none
+20260602-173100
+	bounds: 243, 368, 120, 30
+20260602-173107
+	bounds: 2, 340, 239, 58
+B_L_O_Hand_A
+	bounds: 281, 61, 13, 19
+	rotate: 90
+B_L_O_Hand_B
+	bounds: 387, 80, 11, 11
+B_L_O_Hand_C
+	bounds: 266, 61, 14, 13
+	rotate: 90
+B_L_O_Hand_D
+	bounds: 336, 75, 15, 16
+B_L_O_Hand_E
+	bounds: 345, 39, 14, 13
+B_L_O_Hand_F
+	bounds: 283, 76, 25, 20
+	rotate: 90
+F_Body_A
+	bounds: 355, 118, 15, 18
+F_Body_B
+	bounds: 335, 13, 9, 9
+F_Body_Bag
+	bounds: 345, 264, 17, 19
+	rotate: 90
+F_Body_BagB
+	bounds: 346, 283, 18, 21
+F_Body_C
+	bounds: 305, 75, 29, 12
+	offsets: 0, 0, 29, 13
+F_Body_D
+	bounds: 366, 325, 32, 35
+F_Body_E
+	bounds: 243, 340, 12, 25
+	rotate: 90
+F_Body_F
+	bounds: 219, 61, 14, 45
+	offsets: 0, 0, 14, 46
+	rotate: 90
+F_Body_G
+	bounds: 265, 139, 24, 34
+	rotate: 90
+F_Body_H
+	bounds: 105, 2, 62, 36
+	rotate: 90
+F_C_Mouth
+	bounds: 354, 33, 5, 4
+	offsets: 0, 0, 6, 4
+F_H_Mouth
+	bounds: 143, 58, 9, 6
+	offsets: 0, 0, 9, 7
+F_Hat_A
+	bounds: 302, 57, 16, 21
+	rotate: 90
+F_Hat_B
+	bounds: 203, 12, 47, 23
+	rotate: 90
+F_Hat_C
+	bounds: 270, 229, 57, 73
+	rotate: 90
+F_Hat_D
+	bounds: 27, 79, 23, 84
+F_Hat_E
+	bounds: 52, 128, 70, 63
+	rotate: 90
+F_Hat_F
+	bounds: 346, 306, 18, 46
+F_Hat_G
+	bounds: 228, 19, 39, 40
+F_Head_A
+	bounds: 52, 66, 60, 60
+F_Head_B
+	bounds: 352, 187, 38, 10
+F_Head_C
+	bounds: 270, 288, 74, 64
+F_L_Arm_A
+	bounds: 328, 93, 21, 21
+	offsets: 0, 1, 21, 22
+F_L_Arm_B
+	bounds: 366, 294, 29, 32
+	rotate: 90
+F_L_Arm_C
+	bounds: 345, 229, 34, 33
+F_L_Arm_D
+	bounds: 392, 187, 13, 6
+	rotate: 90
+F_L_Arm_E
+	bounds: 293, 39, 16, 16
+F_L_Braid_A
+	bounds: 267, 165, 25, 37
+	offsets: 0, 0, 26, 37
+	rotate: 90
+F_L_Braid_B
+	bounds: 48, 200, 67, 138
+F_L_C_Eye_A
+	bounds: 391, 202, 25, 7
+	offsets: 0, 1, 25, 8
+	rotate: 90
+F_L_C_Eye_B
+	bounds: 282, 34, 25, 9
+	rotate: 90
+F_L_C_Hand_A
+	bounds: 372, 133, 24, 26
+	rotate: 90
+F_L_D_Eye_A
+	bounds: 39, 50, 8, 4
+F_L_Ear_A
+	bounds: 358, 85, 12, 13
+F_L_Ear_B
+	bounds: 366, 265, 27, 32
+	offsets: 0, 0, 28, 32
+	rotate: 90
+F_L_EyeW_A
+	bounds: 325, 57, 18, 16
+F_L_Eyeball_A
+	bounds: 311, 39, 15, 16
+F_L_Eyebrow
+	bounds: 351, 96, 18, 5
+	offsets: 0, 0, 19, 5
+	rotate: 90
+F_L_Leg_A
+	bounds: 203, 2, 21, 8
+F_L_Leg_B
+	bounds: 306, 164, 26, 36
+	rotate: 90
+F_L_Leg_C
+	bounds: 381, 229, 34, 17
+	offsets: 0, 0, 34, 18
+	rotate: 90
+F_L_Leg_D
+	bounds: 114, 66, 39, 51
+	offsets: 0, 0, 39, 56
+F_L_O_Hand_A
+	bounds: 372, 107, 14, 12
+	offsets: 0, 0, 14, 13
+F_L_O_Hand_B
+	bounds: 318, 22, 15, 15
+F_L_O_Hand_C
+	bounds: 372, 79, 13, 13
+	offsets: 0, 0, 14, 13
+F_L_O_Hand_D
+	bounds: 387, 67, 11, 11
+F_L_O_Hand_E
+	bounds: 328, 116, 25, 20
+F_L_O_Hand_F
+	bounds: 345, 54, 12, 19
+	offsets: 0, 0, 13, 19
+F_L_U_Eye_A
+	bounds: 372, 121, 26, 10
+F_M_Hair_B
+	bounds: 59, 2, 44, 62
+F_M_Hair_C
+	bounds: 325, 2, 16, 9
+F_M_Hair_D
+	bounds: 155, 58, 37, 59
+	offsets: 1, 0, 38, 59
+F_M_Hair_E
+	bounds: 353, 75, 16, 8
+	offsets: 0, 0, 16, 9
+F_M_Hair_F
+	bounds: 219, 77, 55, 21
+	offsets: 0, 0, 55, 22
+	rotate: 90
+F_M_Hair_G
+	bounds: 2, 2, 55, 46
+F_M_Hair_H
+	bounds: 258, 108, 24, 29
+	offsets: 0, 0, 25, 29
+F_M_Hair_I
+	bounds: 381, 159, 17, 26
+	offsets: 0, 0, 18, 26
+F_O_Mouth
+	bounds: 256, 142, 7, 6
+F_R_Arm_A
+	bounds: 269, 34, 11, 25
+F_R_Arm_B
+	bounds: 356, 355, 11, 7
+	rotate: 90
+F_R_Arm_C
+	bounds: 328, 39, 15, 16
+F_R_Arm_D
+	bounds: 258, 77, 23, 29
+F_R_Arm_E
+	bounds: 337, 138, 22, 33
+	offsets: 0, 1, 22, 34
+	rotate: 90
+F_R_Arm_F
+	bounds: 365, 362, 33, 36
+	offsets: 0, 0, 34, 37
+F_R_Braid_A
+	bounds: 301, 140, 22, 34
+	rotate: 90
+F_R_Braid_B
+	bounds: 117, 204, 63, 134
+F_R_C_Eye_A
+	bounds: 299, 13, 17, 8
+F_R_C_Eye_B
+	bounds: 287, 2, 17, 9
+	offsets: 0, 0, 18, 10
+F_R_C_Hand_A
+	bounds: 27, 56, 23, 21
+F_R_C_Hand_Ab
+	bounds: 305, 89, 23, 21
+	rotate: 90
+F_R_C_Hand_B
+	bounds: 304, 114, 22, 24
+	offsets: 1, 0, 24, 24
+F_R_D_Eye_A
+	bounds: 344, 187, 6, 3
+	offsets: 0, 0, 6, 4
+F_R_Ear_A
+	bounds: 318, 13, 7, 11
+	offsets: 0, 0, 8, 12
+	rotate: 90
+F_R_Ear_B
+	bounds: 344, 162, 23, 35
+	offsets: 0, 0, 24, 35
+	rotate: 90
+F_R_EyeW_A
+	bounds: 372, 94, 11, 14
+	offsets: 0, 0, 12, 15
+	rotate: 90
+F_R_Eyeball_A
+	bounds: 388, 106, 10, 13
+	offsets: 0, 1, 11, 14
+F_R_Eyebrow
+	bounds: 52, 52, 12, 5
+	offsets: 1, 0, 14, 5
+	rotate: 90
+F_R_Leg_A
+	bounds: 352, 199, 28, 37
+	rotate: 90
+F_R_Leg_B
+	bounds: 284, 103, 34, 18
+	rotate: 90
+F_R_Leg_C
+	bounds: 143, 2, 35, 54
+F_R_U_Eye_A
+	bounds: 306, 2, 17, 9
+	offsets: 0, 0, 18, 9
+F_S_Mouth
+	bounds: 27, 50, 10, 4
+F_Tail
+	bounds: 117, 134, 68, 61
+	offsets: 0, 0, 69, 61
+	rotate: 90
+F_Tape_A
+	bounds: 182, 249, 89, 86
+	rotate: 90
+F_Tape_B
+	bounds: 182, 187, 60, 83
+	offsets: 0, 0, 60, 84
+	rotate: 90
+F_W_Light_A
+	bounds: 180, 134, 14, 74
+	rotate: 90
+F_W_Light_B
+	bounds: 117, 119, 13, 74
+	offsets: 0, 0, 14, 74
+	rotate: 90
+F_W_Light_C
+	bounds: 243, 354, 12, 111
+	rotate: 90
+F_W_Light_D
+	bounds: 228, 4, 13, 39
+	rotate: 90
+F_W_Light_E
+	bounds: 242, 77, 14, 55
+	offsets: 0, 38, 14, 93
+F_Wepaon_A
+	bounds: 2, 165, 44, 173
+F_Wepaon_B
+	bounds: 2, 50, 23, 113
+F_Wepaon_Ba
+	bounds: 180, 7, 21, 49
+F_Wepaon_Bb
+	bounds: 194, 61, 23, 71
+F_Wepaon_C
+	bounds: 299, 23, 17, 14
+	offsets: 0, 0, 17, 15
+F_Wepaon_D
+	bounds: 343, 2, 9, 9
+F_Wepaon_E
+	bounds: 388, 93, 10, 11
+F_Wepaon_F
+	bounds: 359, 59, 14, 12
+	rotate: 90
+F_Wepaon_G
+	bounds: 335, 24, 13, 17
+	rotate: 90
+F_Wepaon_H
+	bounds: 358, 100, 12, 16
+	offsets: 0, 0, 13, 17
+F_Wepaon_I
+	bounds: 267, 192, 35, 83
+	rotate: 90
+F_Wepaon_Ib
+	bounds: 180, 150, 35, 83
+	rotate: 90
+F_Wepaon_J
+	bounds: 269, 7, 25, 16
+	offsets: 0, 0, 25, 17
+	rotate: 90
+F_Wepaon_K
+	bounds: 287, 13, 10, 19
